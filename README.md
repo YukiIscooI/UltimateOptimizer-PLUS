@@ -2,7 +2,7 @@
 
 A Windows 10/11 tuning tool you can actually trust: one PowerShell file, no installer, no downloads, no telemetry. It shows what your hardware is doing, fixes real misconfiguration and explains every change. Every change can be undone with one button.
 
-![Live monitor](docs/screenshots/live-monitor.png)
+![Live monitor](docs/screenshots/monitor.png)
 
 ## What it does
 
