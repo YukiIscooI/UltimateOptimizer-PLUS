@@ -1,0 +1,4 @@
+# Windows PowerShell 5.1 needs CRLF + the UTF-8 BOM the script is saved with; keep both on every checkout.
+*.ps1 text eol=crlf
+*.md  text eol=lf
+*.png binary

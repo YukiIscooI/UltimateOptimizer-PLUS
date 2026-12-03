@@ -1,0 +1,12 @@
+# Runtime output (the app writes these outside the repo, but just in case)
+UltimateOptimizer_Backup_*/
+journal*.json
+settings.json
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
